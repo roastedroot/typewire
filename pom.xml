@@ -73,7 +73,7 @@
     <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <surefire-plugin.version>3.5.2</surefire-plugin.version>
-    <zip4j.version>2.11.6</zip4j.version>
+    <zip4j.version>2.12.0</zip4j.version>
 
     <endive.version>1.3.0</endive.version>
     <zerofs.version>0.2.0</zerofs.version>
